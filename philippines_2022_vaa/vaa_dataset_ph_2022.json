@@ -1,0 +1,906 @@
+{
+  "meta": {
+    "title": "Prototype Voting Advice Application dataset for the 2022 Philippine presidential election",
+    "version": "0.1-example",
+    "method_note": "This example fully codes 12 of 30 generated statements. Neutral (0) can mean moderation, mixed stance, or insufficient reliable evidence; check confidence and justification.",
+    "position_scale": {
+      "agree": 1,
+      "neutral_or_unclear": 0,
+      "disagree": -1
+    }
+  },
+  "statements": [
+    {
+      "id": "S01",
+      "text": "The national government should expand large-scale infrastructure spending even if it requires higher public borrowing.",
+      "domain": "Infrastructure & fiscal policy",
+      "dimension": "state-led development vs fiscal restraint"
+    },
+    {
+      "id": "S02",
+      "text": "The government should prioritize direct cash transfers and anti-poverty subsidies over broad tax cuts.",
+      "domain": "Social welfare",
+      "dimension": "economic left-right"
+    },
+    {
+      "id": "S03",
+      "text": "The Philippines should publicly disclose SALNs and strengthen Freedom of Information rules for all senior officials.",
+      "domain": "Anti-corruption & transparency",
+      "dimension": "open government vs executive discretion"
+    },
+    {
+      "id": "S04",
+      "text": "Convicted corrupt public officials should receive harsher penalties and be prioritized by anti-corruption enforcement agencies.",
+      "domain": "Anti-corruption & rule of law",
+      "dimension": "legal accountability vs discretionary governance"
+    },
+    {
+      "id": "S05",
+      "text": "The Philippines should assert the 2016 arbitral ruling in the West Philippine Sea as a condition for joint exploration with China.",
+      "domain": "Foreign policy & sovereignty",
+      "dimension": "rules-based sovereignty vs pragmatic accommodation"
+    },
+    {
+      "id": "S06",
+      "text": "The Philippines should maintain security cooperation with the United States while also keeping economic channels open with China.",
+      "domain": "Foreign policy",
+      "dimension": "alliance-balancing vs non-alignment"
+    },
+    {
+      "id": "S07",
+      "text": "The death penalty should be reinstated for heinous crimes.",
+      "domain": "Criminal justice",
+      "dimension": "authoritarian-punitive vs rights-based"
+    },
+    {
+      "id": "S08",
+      "text": "The minimum age of criminal responsibility should be lowered below 15.",
+      "domain": "Criminal justice & youth policy",
+      "dimension": "punitive order vs child protection"
+    },
+    {
+      "id": "S09",
+      "text": "Divorce should be legalized nationwide with safeguards against abuse and coercion.",
+      "domain": "Family law & social policy",
+      "dimension": "social liberal vs social conservative"
+    },
+    {
+      "id": "S10",
+      "text": "Same-sex civil unions should be legally recognized even if marriage law is unchanged.",
+      "domain": "Civil rights",
+      "dimension": "social liberal vs social conservative"
+    },
+    {
+      "id": "S11",
+      "text": "Abortion should be legally available at least in cases of rape, incest, or medical necessity.",
+      "domain": "Reproductive rights",
+      "dimension": "social liberal vs social conservative"
+    },
+    {
+      "id": "S12",
+      "text": "The national government should prioritize MSME stimulus, concessional loans, and local enterprise support in economic recovery.",
+      "domain": "Economy & jobs",
+      "dimension": "inclusive developmentalism vs market minimalism"
+    },
+    {
+      "id": "S13",
+      "text": "The state should create stronger penalties for deliberate large-scale online disinformation by platforms and political actors.",
+      "domain": "Digital governance",
+      "dimension": "information regulation vs speech minimalism"
+    },
+    {
+      "id": "S14",
+      "text": "The government should continue universal health care implementation and reform PhilHealth governance before expanding new benefit promises.",
+      "domain": "Health policy",
+      "dimension": "welfare state capacity vs ad hoc assistance"
+    },
+    {
+      "id": "S15",
+      "text": "Agriculture policy should focus on farm-to-market infrastructure and domestic food production before relying on imports.",
+      "domain": "Agriculture & food security",
+      "dimension": "producer protection vs consumer/import liberalism"
+    },
+    {
+      "id": "S16",
+      "text": "The Philippines should encourage more foreign direct investment by easing business restrictions while preserving labor protections.",
+      "domain": "Investment & trade",
+      "dimension": "open economy vs economic nationalism"
+    },
+    {
+      "id": "S17",
+      "text": "Political dynasties should be restricted through enabling legislation.",
+      "domain": "Political reform",
+      "dimension": "anti-oligarchic reform vs local elite autonomy"
+    },
+    {
+      "id": "S18",
+      "text": "The drug war should shift from lethal enforcement to rehabilitation, prevention, and due process.",
+      "domain": "Security & human rights",
+      "dimension": "rights-based security vs coercive order"
+    },
+    {
+      "id": "S19",
+      "text": "Public-private partnerships should be preferred over foreign official development assistance for major infrastructure where feasible.",
+      "domain": "Infrastructure finance",
+      "dimension": "market partnership vs state/foreign financing"
+    },
+    {
+      "id": "S20",
+      "text": "Climate adaptation and renewable energy should be mainstreamed into infrastructure planning.",
+      "domain": "Climate & environment",
+      "dimension": "green developmentalism vs growth-first"
+    },
+    {
+      "id": "S21",
+      "text": "Responsible mining should be allowed when environmental safeguards and local consent requirements are met.",
+      "domain": "Environment & extractives",
+      "dimension": "regulated development vs environmental restriction"
+    },
+    {
+      "id": "S22",
+      "text": "Contractualization should be ended through labor reform, even if business groups oppose it.",
+      "domain": "Labor policy",
+      "dimension": "labor protection vs employer flexibility"
+    },
+    {
+      "id": "S23",
+      "text": "COVID-era recovery should prioritize vaccination, testing, and local public health capacity over broad lockdowns.",
+      "domain": "Public health",
+      "dimension": "public-health capacity vs restriction-based governance"
+    },
+    {
+      "id": "S24",
+      "text": "The government should expand socialized housing as a national priority.",
+      "domain": "Housing & urban policy",
+      "dimension": "social welfare vs market provision"
+    },
+    {
+      "id": "S25",
+      "text": "Constitutional change should be considered mainly to improve economic provisions, not to extend officials' terms.",
+      "domain": "Constitutional reform",
+      "dimension": "institutional reform vs status quo"
+    },
+    {
+      "id": "S26",
+      "text": "The education recovery plan should prioritize face-to-face classes in low-risk areas and learning support for students without internet access.",
+      "domain": "Education",
+      "dimension": "equity-based public services vs minimal intervention"
+    },
+    {
+      "id": "S27",
+      "text": "The president should participate in public debates as a democratic accountability norm.",
+      "domain": "Democratic accountability",
+      "dimension": "deliberative democracy vs plebiscitary campaigning"
+    },
+    {
+      "id": "S28",
+      "text": "The Philippines should strengthen local shipbuilding and domestic industry through targeted state support.",
+      "domain": "Industrial policy",
+      "dimension": "economic nationalism vs import reliance"
+    },
+    {
+      "id": "S29",
+      "text": "The national government should pursue digitalization of public services to reduce red tape and corruption opportunities.",
+      "domain": "Governance & digital state",
+      "dimension": "technocratic reform vs traditional bureaucracy"
+    },
+    {
+      "id": "S30",
+      "text": "Anti-poverty policy should be framed as jobs and livelihood creation rather than charity alone.",
+      "domain": "Poverty & development",
+      "dimension": "productive inclusion vs passive welfare"
+    }
+  ],
+  "candidates": [
+    {
+      "id": "C_BBM",
+      "name": "Ferdinand 'Bongbong' Marcos Jr.",
+      "shortName": "Bongbong Marcos",
+      "party_or_ticket": "Partido Federal ng Pilipinas / UniTeam",
+      "note": "Coded cautiously because his 2022 campaign emphasized unity and continuity more than a detailed manifesto; lower confidence where evidence is indirect."
+    },
+    {
+      "id": "C_LR",
+      "name": "Maria Leonor 'Leni' Robredo",
+      "shortName": "Leni Robredo",
+      "party_or_ticket": "Independent / Liberal Party affiliation",
+      "note": "Coded from campaign platform reporting, interviews, and debate statements emphasizing good governance, health, MSMEs, and rule-based foreign policy."
+    },
+    {
+      "id": "C_MP",
+      "name": "Emmanuel 'Manny' Pacquiao",
+      "shortName": "Manny Pacquiao",
+      "party_or_ticket": "PROMDI / PDP-Laban faction",
+      "note": "Coded from anti-corruption, anti-poverty, socially conservative, and investment/jobs campaign statements."
+    },
+    {
+      "id": "C_IM",
+      "name": "Francisco 'Isko Moreno' Domagoso",
+      "shortName": "Isko Moreno",
+      "party_or_ticket": "Aksyon Demokratiko",
+      "note": "Coded from issue interviews and campaign statements emphasizing centrist governance, Manila-style service delivery, FOI/SALN, MSMEs, and selected social liberal positions."
+    }
+  ],
+  "positions": [
+    {
+      "statementId": "S01",
+      "candidateId": "C_BBM",
+      "position": 1,
+      "confidence": 0.86,
+      "justification": "Marcos vowed to expand/continue Build, Build, Build, including digital towers, railways, bridges, skyways and farm-to-market infrastructure; borrowing implications are not explicit, so confidence is not maximal.",
+      "sources": [
+        {
+          "label": "pna_bbb",
+          "url": "https://www.pna.gov.ph/articles/1179572"
+        },
+        {
+          "label": "csis_marcos",
+          "url": "https://www.csis.org/analysis/what-does-incoming-marcos-administration-mean-philippine-economy-and-international-trade"
+        }
+      ]
+    },
+    {
+      "statementId": "S01",
+      "candidateId": "C_LR",
+      "position": 0,
+      "confidence": 0.62,
+      "justification": "Robredo supported continuing BBB but favored PPPs; she was not clearly pro-borrowing, so coded neutral on the borrowing-heavy statement.",
+      "sources": [
+        {
+          "label": "robredo_wiki",
+          "url": "https://en.wikipedia.org/wiki/Leni_Robredo_2022_presidential_campaign"
+        }
+      ]
+    },
+    {
+      "statementId": "S01",
+      "candidateId": "C_MP",
+      "position": 0,
+      "confidence": 0.45,
+      "justification": "Pacquiao emphasized jobs, poverty, and investment more than debt-financed infrastructure; no clear direct position found for the borrowing tradeoff.",
+      "sources": [
+        {
+          "label": "pacquiao_beat",
+          "url": "https://thebeat.asia/manila/presidential-aspirant-manny-pacquiaos-stand-on-key-issues"
+        },
+        {
+          "label": "philstar_abunda",
+          "url": "https://philstarlife.com/news-and-views/540769-presidential-candidates-stance-national-personal-issues"
+        }
+      ]
+    },
+    {
+      "statementId": "S01",
+      "candidateId": "C_IM",
+      "position": 1,
+      "confidence": 0.7,
+      "justification": "Moreno campaigned on infrastructure-style local delivery and job generation; direct borrowing preference is less clear, so coded agree with moderate confidence.",
+      "sources": [
+        {
+          "label": "isko_wiki",
+          "url": "https://en.wikipedia.org/wiki/Political_positions_of_Isko_Moreno"
+        }
+      ]
+    },
+    {
+      "statementId": "S02",
+      "candidateId": "C_BBM",
+      "position": 1,
+      "confidence": 0.55,
+      "justification": "Marcos made pro-poor cost-of-living promises such as lowering rice prices via subsidies, but did not articulate a tax-cuts-vs-transfers framework.",
+      "sources": [
+        {
+          "label": "csis_marcos",
+          "url": "https://www.csis.org/analysis/what-does-incoming-marcos-administration-mean-philippine-economy-and-international-trade"
+        }
+      ]
+    },
+    {
+      "statementId": "S02",
+      "candidateId": "C_LR",
+      "position": 1,
+      "confidence": 0.7,
+      "justification": "Robredo proposed targeted recovery support and stimulus, especially for MSMEs and vulnerable groups; direct cash transfer framing is partly inferential.",
+      "sources": [
+        {
+          "label": "robredo_wiki",
+          "url": "https://en.wikipedia.org/wiki/Leni_Robredo_2022_presidential_campaign"
+        }
+      ]
+    },
+    {
+      "statementId": "S02",
+      "candidateId": "C_MP",
+      "position": 1,
+      "confidence": 0.82,
+      "justification": "Pacquiao positioned himself as a candidate of the masses and tied corruption eradication to poverty reduction and support for the poor.",
+      "sources": [
+        {
+          "label": "pacquiao_beat",
+          "url": "https://thebeat.asia/manila/presidential-aspirant-manny-pacquiaos-stand-on-key-issues"
+        }
+      ]
+    },
+    {
+      "statementId": "S02",
+      "candidateId": "C_IM",
+      "position": 1,
+      "confidence": 0.72,
+      "justification": "Moreno supported socialized housing and MSME financial assistance; anti-poverty delivery rather than tax cuts fits his campaign emphasis.",
+      "sources": [
+        {
+          "label": "isko_wiki",
+          "url": "https://en.wikipedia.org/wiki/Political_positions_of_Isko_Moreno"
+        }
+      ]
+    },
+    {
+      "statementId": "S03",
+      "candidateId": "C_BBM",
+      "position": 0,
+      "confidence": 0.35,
+      "justification": "Marcos's transparency stance is less consistently documented in accessible campaign materials; debate absence and lower programmatic specificity reduce confidence.",
+      "sources": [
+        {
+          "label": "cnn_debate_summary",
+          "url": "https://abtheflame.net/news/2022/03/a-few-tense-moments-lots-of-promises-during-cnn-ph-debate/"
+        },
+        {
+          "label": "csis_marcos",
+          "url": "https://www.csis.org/analysis/what-does-incoming-marcos-administration-mean-philippine-economy-and-international-trade"
+        }
+      ]
+    },
+    {
+      "statementId": "S03",
+      "candidateId": "C_LR",
+      "position": 1,
+      "confidence": 0.9,
+      "justification": "Robredo's campaign emphasized good governance, transparency, and anti-corruption as a central platform.",
+      "sources": [
+        {
+          "label": "robredo_wiki",
+          "url": "https://en.wikipedia.org/wiki/Leni_Robredo_2022_presidential_campaign"
+        }
+      ]
+    },
+    {
+      "statementId": "S03",
+      "candidateId": "C_MP",
+      "position": 1,
+      "confidence": 0.78,
+      "justification": "Pacquiao made anti-corruption central to his presidential campaign; specific FOI/SALN mechanics are less direct.",
+      "sources": [
+        {
+          "label": "pacquiao_beat",
+          "url": "https://thebeat.asia/manila/presidential-aspirant-manny-pacquiaos-stand-on-key-issues"
+        }
+      ]
+    },
+    {
+      "statementId": "S03",
+      "candidateId": "C_IM",
+      "position": 1,
+      "confidence": 0.92,
+      "justification": "Moreno explicitly favored public SALN disclosure and stronger Freedom of Information policy.",
+      "sources": [
+        {
+          "label": "isko_wiki",
+          "url": "https://en.wikipedia.org/wiki/Political_positions_of_Isko_Moreno"
+        }
+      ]
+    },
+    {
+      "statementId": "S04",
+      "candidateId": "C_BBM",
+      "position": 1,
+      "confidence": 0.5,
+      "justification": "Marcos made anti-corruption statements, but public concerns about cronyism and lack of detailed plan lower confidence.",
+      "sources": [
+        {
+          "label": "csis_marcos",
+          "url": "https://www.csis.org/analysis/what-does-incoming-marcos-administration-mean-philippine-economy-and-international-trade"
+        }
+      ]
+    },
+    {
+      "statementId": "S04",
+      "candidateId": "C_LR",
+      "position": 1,
+      "confidence": 0.88,
+      "justification": "Robredo's platform centered good governance and anti-corruption enforcement.",
+      "sources": [
+        {
+          "label": "robredo_wiki",
+          "url": "https://en.wikipedia.org/wiki/Leni_Robredo_2022_presidential_campaign"
+        }
+      ]
+    },
+    {
+      "statementId": "S04",
+      "candidateId": "C_MP",
+      "position": 1,
+      "confidence": 0.95,
+      "justification": "Pacquiao explicitly said corruption was the biggest problem and prioritized punishing corrupt officials.",
+      "sources": [
+        {
+          "label": "pacquiao_beat",
+          "url": "https://thebeat.asia/manila/presidential-aspirant-manny-pacquiaos-stand-on-key-issues"
+        }
+      ]
+    },
+    {
+      "statementId": "S04",
+      "candidateId": "C_IM",
+      "position": 1,
+      "confidence": 0.85,
+      "justification": "Moreno supported transparency and accountability measures and condemned corruption tied to martial law abuses.",
+      "sources": [
+        {
+          "label": "isko_wiki",
+          "url": "https://en.wikipedia.org/wiki/Political_positions_of_Isko_Moreno"
+        }
+      ]
+    },
+    {
+      "statementId": "S05",
+      "candidateId": "C_BBM",
+      "position": 0,
+      "confidence": 0.45,
+      "justification": "Marcos advocated pragmatic management of China relations; direct support for making the arbitral ruling a condition is unclear from accessible campaign summaries.",
+      "sources": [
+        {
+          "label": "philstar_abunda",
+          "url": "https://philstarlife.com/news-and-views/540769-presidential-candidates-stance-national-personal-issues"
+        },
+        {
+          "label": "csis_marcos",
+          "url": "https://www.csis.org/analysis/what-does-incoming-marcos-administration-mean-philippine-economy-and-international-trade"
+        }
+      ]
+    },
+    {
+      "statementId": "S05",
+      "candidateId": "C_LR",
+      "position": 1,
+      "confidence": 0.93,
+      "justification": "Robredo said any deal with China on territorial disputes or joint exploration should recognize the 2016 arbitral ruling.",
+      "sources": [
+        {
+          "label": "robredo_wiki",
+          "url": "https://en.wikipedia.org/wiki/Leni_Robredo_2022_presidential_campaign"
+        }
+      ]
+    },
+    {
+      "statementId": "S05",
+      "candidateId": "C_MP",
+      "position": 1,
+      "confidence": 0.65,
+      "justification": "Pacquiao took nationalist and sovereignty-oriented positions on the West Philippine Sea in campaign interviews, but the exact conditionality phrasing is less direct.",
+      "sources": [
+        {
+          "label": "philstar_abunda",
+          "url": "https://philstarlife.com/news-and-views/540769-presidential-candidates-stance-national-personal-issues"
+        }
+      ]
+    },
+    {
+      "statementId": "S05",
+      "candidateId": "C_IM",
+      "position": 1,
+      "confidence": 0.62,
+      "justification": "Moreno expressed strong positions on domestic maritime capacity and national interest; exact arbitral-ruling conditionality is less directly documented in the sources used.",
+      "sources": [
+        {
+          "label": "isko_wiki",
+          "url": "https://en.wikipedia.org/wiki/Political_positions_of_Isko_Moreno"
+        },
+        {
+          "label": "philstar_abunda",
+          "url": "https://philstarlife.com/news-and-views/540769-presidential-candidates-stance-national-personal-issues"
+        }
+      ]
+    },
+    {
+      "statementId": "S06",
+      "candidateId": "C_BBM",
+      "position": 1,
+      "confidence": 0.8,
+      "justification": "Analysts expected Marcos to maintain continuity while taking a less ideologically anti-Western posture; his administration was expected to manage both U.S. and China ties.",
+      "sources": [
+        {
+          "label": "csis_marcos",
+          "url": "https://www.csis.org/analysis/what-does-incoming-marcos-administration-mean-philippine-economy-and-international-trade"
+        }
+      ]
+    },
+    {
+      "statementId": "S06",
+      "candidateId": "C_LR",
+      "position": 1,
+      "confidence": 0.82,
+      "justification": "Robredo supported asserting rights against China while remaining open to cooperation with China in trade and investment.",
+      "sources": [
+        {
+          "label": "robredo_wiki",
+          "url": "https://en.wikipedia.org/wiki/Leni_Robredo_2022_presidential_campaign"
+        }
+      ]
+    },
+    {
+      "statementId": "S06",
+      "candidateId": "C_MP",
+      "position": 0,
+      "confidence": 0.55,
+      "justification": "Pacquiao's accessible issue materials emphasize sovereignty and investment attraction more than a clear alliance-balancing doctrine.",
+      "sources": [
+        {
+          "label": "pacquiao_beat",
+          "url": "https://thebeat.asia/manila/presidential-aspirant-manny-pacquiaos-stand-on-key-issues"
+        },
+        {
+          "label": "philstar_abunda",
+          "url": "https://philstarlife.com/news-and-views/540769-presidential-candidates-stance-national-personal-issues"
+        }
+      ]
+    },
+    {
+      "statementId": "S06",
+      "candidateId": "C_IM",
+      "position": 0,
+      "confidence": 0.52,
+      "justification": "Moreno emphasized pragmatic governance and national interest; specific U.S.-China balancing is not clearly established from accessible sources.",
+      "sources": [
+        {
+          "label": "philstar_abunda",
+          "url": "https://philstarlife.com/news-and-views/540769-presidential-candidates-stance-national-personal-issues"
+        },
+        {
+          "label": "isko_wiki",
+          "url": "https://en.wikipedia.org/wiki/Political_positions_of_Isko_Moreno"
+        }
+      ]
+    },
+    {
+      "statementId": "S07",
+      "candidateId": "C_BBM",
+      "position": -1,
+      "confidence": 0.85,
+      "justification": "Marcos stated the death penalty was not effective in curbing crime.",
+      "sources": [
+        {
+          "label": "gma_stand",
+          "url": "https://www.gmanetwork.com/news/eleksyon2022/standonissues/"
+        }
+      ]
+    },
+    {
+      "statementId": "S07",
+      "candidateId": "C_LR",
+      "position": -1,
+      "confidence": 0.82,
+      "justification": "Robredo expressed openness to hearing divergent views but did not support reinstating the death penalty; coded disagree.",
+      "sources": [
+        {
+          "label": "robredo_wiki",
+          "url": "https://en.wikipedia.org/wiki/Leni_Robredo_2022_presidential_campaign"
+        },
+        {
+          "label": "gma_stand",
+          "url": "https://www.gmanetwork.com/news/eleksyon2022/standonissues/"
+        }
+      ]
+    },
+    {
+      "statementId": "S07",
+      "candidateId": "C_MP",
+      "position": 1,
+      "confidence": 0.9,
+      "justification": "Pacquiao has supported the death penalty for certain heinous crimes; his campaign persona was socially conservative and punitive on crime.",
+      "sources": [
+        {
+          "label": "gma_stand",
+          "url": "https://www.gmanetwork.com/news/eleksyon2022/standonissues/"
+        },
+        {
+          "label": "pacquiao_beat",
+          "url": "https://thebeat.asia/manila/presidential-aspirant-manny-pacquiaos-stand-on-key-issues"
+        }
+      ]
+    },
+    {
+      "statementId": "S07",
+      "candidateId": "C_IM",
+      "position": -1,
+      "confidence": 0.94,
+      "justification": "Moreno opposed reinstating the death penalty, calling it cruel and risky for wrongly sentenced prisoners.",
+      "sources": [
+        {
+          "label": "isko_wiki",
+          "url": "https://en.wikipedia.org/wiki/Political_positions_of_Isko_Moreno"
+        }
+      ]
+    },
+    {
+      "statementId": "S08",
+      "candidateId": "C_BBM",
+      "position": -1,
+      "confidence": 0.86,
+      "justification": "Marcos opposed lowering the minimum age of criminal responsibility and favored rehabilitation.",
+      "sources": [
+        {
+          "label": "gma_stand",
+          "url": "https://www.gmanetwork.com/news/eleksyon2022/standonissues/"
+        }
+      ]
+    },
+    {
+      "statementId": "S08",
+      "candidateId": "C_LR",
+      "position": -1,
+      "confidence": 0.8,
+      "justification": "Robredo is coded against punitive child-crime lowering based on rights-based platform alignment and issue-survey summaries; confidence is moderate.",
+      "sources": [
+        {
+          "label": "gma_stand",
+          "url": "https://www.gmanetwork.com/news/eleksyon2022/standonissues/"
+        },
+        {
+          "label": "robredo_wiki",
+          "url": "https://en.wikipedia.org/wiki/Leni_Robredo_2022_presidential_campaign"
+        }
+      ]
+    },
+    {
+      "statementId": "S08",
+      "candidateId": "C_MP",
+      "position": 0,
+      "confidence": 0.45,
+      "justification": "Pacquiao's direct position on this precise question was not clearly established in the sources used.",
+      "sources": [
+        {
+          "label": "gma_stand",
+          "url": "https://www.gmanetwork.com/news/eleksyon2022/standonissues/"
+        }
+      ]
+    },
+    {
+      "statementId": "S08",
+      "candidateId": "C_IM",
+      "position": -1,
+      "confidence": 0.94,
+      "justification": "Moreno explicitly opposed lowering the age of criminal liability from 15 to 9.",
+      "sources": [
+        {
+          "label": "isko_wiki",
+          "url": "https://en.wikipedia.org/wiki/Political_positions_of_Isko_Moreno"
+        }
+      ]
+    },
+    {
+      "statementId": "S09",
+      "candidateId": "C_BBM",
+      "position": 1,
+      "confidence": 0.82,
+      "justification": "Marcos said he was open to divorce but did not want it made too easy; coded agree with safeguards.",
+      "sources": [
+        {
+          "label": "gma_stand",
+          "url": "https://www.gmanetwork.com/news/eleksyon2022/standonissues/"
+        }
+      ]
+    },
+    {
+      "statementId": "S09",
+      "candidateId": "C_LR",
+      "position": -1,
+      "confidence": 0.84,
+      "justification": "Robredo did not support divorce, preferring more accessible annulment/nullification first while remaining open to dialogue.",
+      "sources": [
+        {
+          "label": "robredo_wiki",
+          "url": "https://en.wikipedia.org/wiki/Leni_Robredo_2022_presidential_campaign"
+        }
+      ]
+    },
+    {
+      "statementId": "S09",
+      "candidateId": "C_MP",
+      "position": -1,
+      "confidence": 0.86,
+      "justification": "Pacquiao's socially conservative stance and issue summaries place him against divorce.",
+      "sources": [
+        {
+          "label": "gma_stand",
+          "url": "https://www.gmanetwork.com/news/eleksyon2022/standonissues/"
+        },
+        {
+          "label": "pacquiao_beat",
+          "url": "https://thebeat.asia/manila/presidential-aspirant-manny-pacquiaos-stand-on-key-issues"
+        }
+      ]
+    },
+    {
+      "statementId": "S09",
+      "candidateId": "C_IM",
+      "position": 1,
+      "confidence": 0.94,
+      "justification": "Moreno favored legalizing divorce in the Philippines.",
+      "sources": [
+        {
+          "label": "isko_wiki",
+          "url": "https://en.wikipedia.org/wiki/Political_positions_of_Isko_Moreno"
+        }
+      ]
+    },
+    {
+      "statementId": "S10",
+      "candidateId": "C_BBM",
+      "position": 1,
+      "confidence": 0.82,
+      "justification": "Marcos said he would sign a same-sex union bill if Congress passed one.",
+      "sources": [
+        {
+          "label": "gma_stand",
+          "url": "https://www.gmanetwork.com/news/eleksyon2022/standonissues/"
+        }
+      ]
+    },
+    {
+      "statementId": "S10",
+      "candidateId": "C_LR",
+      "position": 1,
+      "confidence": 0.92,
+      "justification": "Robredo supported same-sex civil unions while distinguishing them from same-sex marriage.",
+      "sources": [
+        {
+          "label": "robredo_wiki",
+          "url": "https://en.wikipedia.org/wiki/Leni_Robredo_2022_presidential_campaign"
+        }
+      ]
+    },
+    {
+      "statementId": "S10",
+      "candidateId": "C_MP",
+      "position": -1,
+      "confidence": 0.85,
+      "justification": "Pacquiao has been publicly socially conservative on same-sex marriage/relationships; coded against civil unions with high but not maximal confidence.",
+      "sources": [
+        {
+          "label": "gma_stand",
+          "url": "https://www.gmanetwork.com/news/eleksyon2022/standonissues/"
+        },
+        {
+          "label": "pacquiao_beat",
+          "url": "https://thebeat.asia/manila/presidential-aspirant-manny-pacquiaos-stand-on-key-issues"
+        }
+      ]
+    },
+    {
+      "statementId": "S10",
+      "candidateId": "C_IM",
+      "position": -1,
+      "confidence": 0.72,
+      "justification": "Moreno opposed same-sex marriage; the sources used do not clearly show support for civil unions, so coded disagree/unclear-conservative with moderate confidence.",
+      "sources": [
+        {
+          "label": "isko_wiki",
+          "url": "https://en.wikipedia.org/wiki/Political_positions_of_Isko_Moreno"
+        },
+        {
+          "label": "gma_stand",
+          "url": "https://www.gmanetwork.com/news/eleksyon2022/standonissues/"
+        }
+      ]
+    },
+    {
+      "statementId": "S11",
+      "candidateId": "C_BBM",
+      "position": 1,
+      "confidence": 0.88,
+      "justification": "Marcos favored allowing abortion for rape and incest victims.",
+      "sources": [
+        {
+          "label": "gma_stand",
+          "url": "https://www.gmanetwork.com/news/eleksyon2022/standonissues/"
+        }
+      ]
+    },
+    {
+      "statementId": "S11",
+      "candidateId": "C_LR",
+      "position": 0,
+      "confidence": 0.7,
+      "justification": "Robredo opposed abortion personally but was open to decriminalization discussions in some cases; neutral best captures mixed stance.",
+      "sources": [
+        {
+          "label": "robredo_wiki",
+          "url": "https://en.wikipedia.org/wiki/Leni_Robredo_2022_presidential_campaign"
+        }
+      ]
+    },
+    {
+      "statementId": "S11",
+      "candidateId": "C_MP",
+      "position": -1,
+      "confidence": 0.9,
+      "justification": "Pacquiao's socially conservative position places him against abortion exceptions in issue summaries.",
+      "sources": [
+        {
+          "label": "gma_stand",
+          "url": "https://www.gmanetwork.com/news/eleksyon2022/standonissues/"
+        },
+        {
+          "label": "pacquiao_beat",
+          "url": "https://thebeat.asia/manila/presidential-aspirant-manny-pacquiaos-stand-on-key-issues"
+        }
+      ]
+    },
+    {
+      "statementId": "S11",
+      "candidateId": "C_IM",
+      "position": -1,
+      "confidence": 0.86,
+      "justification": "Moreno opposed abortion even in rape/incest contexts, while accepting medical-necessity exceptions under existing law.",
+      "sources": [
+        {
+          "label": "isko_wiki",
+          "url": "https://en.wikipedia.org/wiki/Political_positions_of_Isko_Moreno"
+        }
+      ]
+    },
+    {
+      "statementId": "S12",
+      "candidateId": "C_BBM",
+      "position": 1,
+      "confidence": 0.58,
+      "justification": "Marcos emphasized ease of doing business, recovery, and investment; specific MSME stimulus is less direct.",
+      "sources": [
+        {
+          "label": "csis_marcos",
+          "url": "https://www.csis.org/analysis/what-does-incoming-marcos-administration-mean-philippine-economy-and-international-trade"
+        }
+      ]
+    },
+    {
+      "statementId": "S12",
+      "candidateId": "C_LR",
+      "position": 1,
+      "confidence": 0.95,
+      "justification": "Robredo proposed a large MSME stimulus package and repeatedly emphasized small business support.",
+      "sources": [
+        {
+          "label": "robredo_wiki",
+          "url": "https://en.wikipedia.org/wiki/Leni_Robredo_2022_presidential_campaign"
+        }
+      ]
+    },
+    {
+      "statementId": "S12",
+      "candidateId": "C_MP",
+      "position": 1,
+      "confidence": 0.88,
+      "justification": "Pacquiao said he would focus on local brands and MSMEs as part of jobs and livelihood creation.",
+      "sources": [
+        {
+          "label": "pacquiao_beat",
+          "url": "https://thebeat.asia/manila/presidential-aspirant-manny-pacquiaos-stand-on-key-issues"
+        }
+      ]
+    },
+    {
+      "statementId": "S12",
+      "candidateId": "C_IM",
+      "position": 1,
+      "confidence": 0.94,
+      "justification": "Moreno supported financial assistance and 0% interest loans for MSMEs.",
+      "sources": [
+        {
+          "label": "isko_wiki",
+          "url": "https://en.wikipedia.org/wiki/Political_positions_of_Isko_Moreno"
+        }
+      ]
+    }
+  ]
+}
